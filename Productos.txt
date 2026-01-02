@@ -1,0 +1,244 @@
+Diagrama de Flujo de Platos:
+
+Nombre del Restaurante: Miramar
+Leyenda: Restaurante Turistico
+Lugar: Puerto Pizarro, Tumbes
+
+Platos por Categoría:
+
+Ceviches: 
+    - Ceviche de Pescado (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Ceviche de Conchas Negras (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+
+Sudados: 
+    - Sudado de Robalo (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Sudado de Cabrilla (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Sudado de Conchas (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Sudado de Cangrejo (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Parihuela (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Sudado de Pescado Blanco (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+Chicharrones:
+    - Chicharron de Mixto (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Chicharron de Langostino (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Chicharron de Pota (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Chicharron de Pescado (
+        Sección: 
+        - Personal: 40.00 Soles
+        - Mediano: 70.00 Soles
+        - Familiar: 90.00 Soles
+    )
+    - Chicharron de Pollo (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 70.00 Soles
+        - Familiar: 90.00 Soles
+    )
+Mariscos: 
+    - Jalea Mixta (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 120.00 Soles
+    )
+    - Chaufa de Mariscos (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+Fritos: 
+    - Robalo Frito ( 
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Filete de Mero ( 
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Filete de Lenguado ( 
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Pescado Blanco ( 
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+Arroces: 
+    - Arroz con Langostino (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Arroz con Conchas (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Arroz con Mariscos (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+Platos Especiales:
+    - Langosta al Ajo (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Choritos a la Chalaca (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+    - Conchas Asadas (
+        Sección: 
+        - Personal: 50.00 Soles
+        - Mediano: 80.00 Soles
+        - Familiar: 100.00 Soles
+    )
+Rondas Marinas: 
+    - Carrucel de Mariscos (
+        Sección: 
+        - Mediano: 120.00 Soles
+        - Familiar: 150.00 Soles
+    )
+    - Ronda de Ceviches (
+        Sección: 
+        - Mediano: 120.00 Soles
+        - Familiar: 150.00 Soles
+    )
+    - Trio Marino (
+        Sección: 
+        - Mediano: 100.00 Soles
+        - Familiar: 120.00 Soles
+    )
+    - Duo Marino (
+        Sección: 
+        - Mediano: 100.00 Soles
+        - Familiar: 120.00 Soles
+    )
+Platos Criollos: 
+    - Lomo Saltado (
+        Sección: 
+        - Personal: 40.00 Soles
+    )
+    - Saltado de Pollo (
+        Sección: 
+        - Personal: 40.00 Soles
+    )
+    - Pollo a la Plancha (
+        Sección: 
+        - Personal: 40.00 Soles
+    )
+    - Milanesa de Pollo (
+        Sección: 
+        - Personal: 40.00 Soles
+    )
+    - Bistec a lo pobre (
+        Sección: 
+        - Personal: 40.00 Soles
+    )
+Piqueos:
+    - Patacones (
+        Sección: 
+        - Personal: 15.00 Soles
+    )
+    - Yucas fritras (
+        Sección: 
+        - Personal: 15.00 Soles
+    )
+    - Chifles (
+        Sección: 
+        - Personal: 15.00 Soles
+    )
+    - Arroz (
+        Sección: 
+        - Personal: 5.00 Soles
+    )
+    - Papas fritas (
+        Sección: 
+        - Personal: 15.00 Soles
+    )
+Bebidas:
+    - Inka Kola 1 1/2 Lt : 15.00 Soles
+    - Inka Kola 2 1/2 Lt : 18.00 Soles
+    - Agua Mineral 500 ml : 5.00 Soles
+    - Chicha Morada : 15.00 Soles
+    - Maracuya : 15.00 Soles
+    - Clarito : 15.00 Soles
+    - Limonada : 15.00 Soles
+Bebidas Alcohólicas:
+    - Cerveza Cristal : 13.00 Soles
+    - Cerveza Cusqueña de Trigo : 10.00 Soles
+    - Cerveza Cusqueña negra : 10.00 Soles
+    - Cerveza Pilsen Callao : 8.00 Soles
+Reservaciones 
+    Escribenos al: +51 912 936 773

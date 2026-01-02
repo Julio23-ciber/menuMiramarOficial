@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Miramar - Carta Virtual</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="restaurant-name">Miramar</h1>
+            <p class="tagline">Restaurante Turístico</p>
+            <p class="location">📍 Puerto Pizarro, Tumbes</p>
+        </div>
+    </header>
+
+    <nav class="nav-categories">
+        <div class="container">
+            <button class="category-btn active" data-category="all">Todo</button>
+            <button class="category-btn" data-category="ceviches">Ceviches</button>
+            <button class="category-btn" data-category="sudados">Sudados</button>
+            <button class="category-btn" data-category="chicharrones">Chicharrones</button>
+            <button class="category-btn" data-category="mariscos">Mariscos</button>
+            <button class="category-btn" data-category="fritos">Fritos</button>
+            <button class="category-btn" data-category="arroces">Arroces</button>
+            <button class="category-btn" data-category="especiales">Especiales</button>
+            <button class="category-btn" data-category="rondas">Rondas Marinas</button>
+            <button class="category-btn" data-category="criollos">Platos Criollos</button>
+            <button class="category-btn" data-category="piqueos">Piqueos</button>
+            <button class="category-btn" data-category="bebidas">Bebidas</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Ceviches -->
+        <section class="menu-section" data-category="ceviches">
+            <h2 class="category-title">🐟 Ceviches</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Ceviche de Pescado</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Ceviche de Conchas Negras</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sudados -->
+        <section class="menu-section" data-category="sudados">
+            <h2 class="category-title">🍲 Sudados</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Sudado de Robalo</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Sudado de Cabrilla</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Sudado de Conchas</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Sudado de Cangrejo</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Parihuela</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Sudado de Pescado Blanco</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chicharrones -->
+        <section class="menu-section" data-category="chicharrones">
+            <h2 class="category-title">🍤 Chicharrones</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Chicharrón de Mixto</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Chicharrón de Langostino</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Chicharrón de Pota</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Chicharrón de Pescado</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 40.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 70.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 90.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Chicharrón de Pollo</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 70.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 90.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mariscos -->
+        <section class="menu-section" data-category="mariscos">
+            <h2 class="category-title">🦐 Mariscos</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Jalea Mixta</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 120.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Chaufa de Mariscos</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fritos -->
+        <section class="menu-section" data-category="fritos">
+            <h2 class="category-title">🐠 Fritos</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Robalo Frito</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Filete de Mero</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Filete de Lenguado</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Pescado Blanco</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Arroces -->
+        <section class="menu-section" data-category="arroces">
+            <h2 class="category-title">🍚 Arroces</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Arroz con Langostino</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Arroz con Conchas</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Arroz con Mariscos</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Platos Especiales -->
+        <section class="menu-section" data-category="especiales">
+            <h2 class="category-title">⭐ Platos Especiales</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Langosta al Ajo</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Choritos a la Chalaca</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Conchas Asadas</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 50.00</span>
+                        <span class="price"><strong>Mediano:</strong> S/ 80.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 100.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rondas Marinas -->
+        <section class="menu-section" data-category="rondas">
+            <h2 class="category-title">🌊 Rondas Marinas</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Carrusel de Mariscos</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Mediano:</strong> S/ 120.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 150.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Ronda de Ceviches</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Mediano:</strong> S/ 120.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 150.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Trío Marino</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Mediano:</strong> S/ 100.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 120.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Dúo Marino</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Mediano:</strong> S/ 100.00</span>
+                        <span class="price"><strong>Familiar:</strong> S/ 120.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Platos Criollos -->
+        <section class="menu-section" data-category="criollos">
+            <h2 class="category-title">🍽️ Platos Criollos</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Lomo Saltado</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 40.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Saltado de Pollo</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 40.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Pollo a la Plancha</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 40.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Milanesa de Pollo</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 40.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Bistec a lo Pobre</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 40.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Piqueos -->
+        <section class="menu-section" data-category="piqueos">
+            <h2 class="category-title">🥔 Piqueos</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Patacones</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 15.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Yucas Fritas</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 15.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Chifles</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 15.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Arroz</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 5.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Papas Fritas</h3>
+                    <div class="prices">
+                        <span class="price"><strong>Personal:</strong> S/ 15.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bebidas -->
+        <section class="menu-section" data-category="bebidas">
+            <h2 class="category-title">🥤 Bebidas</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Inka Kola 1 1/2 Lt</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 15.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Inka Kola 2 1/2 Lt</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 18.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Agua Mineral 500 ml</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 5.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Chicha Morada</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 15.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Maracuyá</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 15.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Clarito</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 15.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Limonada</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 15.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="subcategory-title">🍺 Bebidas Alcohólicas</h3>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3 class="item-name">Cerveza Cristal</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 13.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Cerveza Cusqueña de Trigo</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 10.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Cerveza Cusqueña Negra</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 10.00</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <h3 class="item-name">Cerveza Pilsen Callao</h3>
+                    <div class="prices">
+                        <span class="price single-price">S/ 8.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Reservaciones -->
+    <section class="reservations">
+        <div class="container">
+            <h2 class="reservations-title">📞 Reservaciones</h2>
+            <p class="reservations-text">¡Reserva tu mesa y disfruta de la mejor comida marina!</p>
+            <div class="contact-info">
+                <span class="phone-number">+51 912 936 773</span>
+                <a href="https://wa.me/51912936773?text=Hola,%20quisiera%20hacer%20una%20reservación%20en%20el%20Restaurante%20Miramar" 
+                   target="_blank" 
+                   class="whatsapp-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Escríbenos por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+   <!--  <footer class="footer">
+        <div class="container">
+            <p>© 2026 Restaurante Miramar - Puerto Pizarro, Tumbes</p>
+            <p>Restaurante Turístico</p>
+        </div>
+    </footer> -->
+
+    <script src="script.js"></script>
+</body>
+</html>
